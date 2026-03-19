@@ -1,3 +1,67 @@
+
+##Project Description
+
+The React Routing App is a simple multi-page web application built using React and React Router. It demonstrates how to navigate between different pages (Home, About, Contact) without reloading the browser using client-side routing.
+
+This project helps in understanding how modern web applications handle navigation efficiently using React Router v6. 
+
+##Features
+
+🔄 Client-side routing (no page reload)
+
+🏠 Home, About, Contact pages
+
+🧭 Navigation using header links
+
+❌ Custom 404 Not Found page
+
+⚡ Fast and smooth page transitions
+
+📱 Simple and clean UI 
+
+##Technologies Used
+
+React JS
+
+React Router DOM (v6)
+
+JavaScript (ES6)
+
+HTML5
+
+CSS3 
+
+
+##⚙️ How It Works
+
+The app uses BrowserRouter to manage navigation.
+
+Different URLs render different components:
+
+/ → Home page
+
+/about → About page
+
+/contact → Contact page
+
+A common Header component is displayed on all pages.
+
+If a user enters an invalid URL, a Not Found page is shown. 
+
+
+##Installation Steps
+
+1. Clone the repository git clone https://github.com/PANJAMYNASAIRAM/navigation.git
+2. Go to project folder "cd navigation"
+3. Install dependencies "npm install"
+4. Start the project "npm start"
+
+##Live Demo
+
+https://PANJAMYNASAIRAM.github.io/navigation
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
