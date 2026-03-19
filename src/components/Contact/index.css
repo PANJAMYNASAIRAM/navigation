@@ -1,0 +1,12 @@
+.head {
+  color: #6d396b;
+  font-size: 50px;
+}
+
+.contactcontainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 250px;
+}

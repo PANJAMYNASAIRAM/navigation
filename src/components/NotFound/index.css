@@ -1,0 +1,13 @@
+.notfoundcontainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.notfoundheader {
+  color: #551e53;
+  font-family: Roboto;
+  font-size: 50px;
+  font-weight: normal;
+}

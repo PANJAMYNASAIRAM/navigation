@@ -1,0 +1,19 @@
+.head {
+  color: #6d396b;
+  font-family: Roboto;
+}
+
+.para {
+  color: #6d396b;
+  font-size: 30px;
+  font-family: Roboto;
+  max-width: 450px;
+  text-align: center;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 250px;
+}

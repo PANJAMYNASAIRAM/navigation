@@ -1,0 +1,32 @@
+.logo {
+  display: flex;
+  flex-direction: row;
+}
+
+.image {
+  height: 30px;
+}
+
+.head {
+  font-size: 15px;
+  margin: 10px;
+  font-weight: bold;
+  font-family: Roboto;
+}
+
+.header {
+  font-size: 23px;
+  font-family: Roboto;
+  margin: 20px;
+}
+
+.click {
+  display: flex;
+  flex-direction: row;
+}
+
+.Headcontainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
